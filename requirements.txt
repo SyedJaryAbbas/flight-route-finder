@@ -1,0 +1,8 @@
+# Flight Route Finder — Dependencies
+# All packages are part of Python's standard library.
+# No external packages required.
+#
+# Python >= 3.8
+# tkinter (bundled with Python on Windows & macOS)
+# heapq   (bundled with Python)
+# math    (bundled with Python)
