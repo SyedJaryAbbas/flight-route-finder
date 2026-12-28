@@ -122,10 +122,10 @@ python Project.py
 
 ## 👤 Author
 
-**[Your Name]**  
+**Syed Jary Abbas**  
 DSA Course Project  
-[Your University / Department]  
-[Year]
+Habib University, Computer Science  
+2026
 
 ---
 
